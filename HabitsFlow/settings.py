@@ -84,7 +84,7 @@ DATABASES = {
         'NAME': 'habitsflow',        # имя БД которое дал в pgAdmin
         'USER': 'postgres',          # пользователь PostgreSQL
         'PASSWORD': config('DB_PASSWORD'),   # пароль от postgres
-        'HOST': 'localhost',
+        'HOST': config('DB_HOST', default='localhost'),
         'PORT': '5432',
     }
 }
